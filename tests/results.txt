@@ -1,0 +1,19 @@
+test_bad_frame (test_lab.Lab.test_bad_frame) ... ok
+test_distinct_nonce (test_lab.Lab.test_distinct_nonce) ... ok
+test_expired (test_lab.Lab.test_expired) ... ok
+test_future (test_lab.Lab.test_future) ... ok
+test_modified_does_not_consume_seq (test_lab.Lab.test_modified_does_not_consume_seq) ...   Diterima 2026-12-19T09:23:50+00:00 | OTP dummy 123456 | dikirim 1797672230 | seq 1
+ok
+test_no_counter_reset (test_lab.Lab.test_no_counter_reset) ... ok
+test_no_overwrite (test_lab.Lab.test_no_overwrite) ... ok
+test_plain_replay (test_lab.Lab.test_plain_replay) ...   Diterima 2026-12-19T09:23:50+00:00 | OTP dummy 123456 | dikirim 1797672230
+  Diterima 2026-12-19T09:23:50+00:00 | OTP dummy 123456 | dikirim 1797672230
+ok
+test_restart (test_lab.Lab.test_restart) ...   Diterima 2026-12-19T09:23:50+00:00 | OTP dummy 123456 | dikirim 1797672230 | seq 1
+ok
+test_wrong_key (test_lab.Lab.test_wrong_key) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.327s
+
+OK
